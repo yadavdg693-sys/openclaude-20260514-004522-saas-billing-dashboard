@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
-    "start": "node dist/server.js",
+    "start": "node dist/src/server.js",
     "test": "vitest run",
     "verify:local": "tsx scripts/verify-local.ts",
     "db:proof": "tsx scripts/db-proof.ts"

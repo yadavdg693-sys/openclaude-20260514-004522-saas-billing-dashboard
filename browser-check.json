@@ -1,0 +1,12 @@
+{
+    "url":  "http://127.0.0.1:3124/",
+    "method":  "http_dom_fallback_browser_backend_unavailable",
+    "browser_backend_available":  false,
+    "required_found":  10,
+    "required_total":  10,
+    "missing":  [
+
+                ],
+    "html_length":  9034,
+    "checked_at":  "2026-05-14T08:14:37.0692073+05:30"
+}
