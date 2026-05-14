@@ -1,0 +1,21 @@
+{
+    "baseUrl":  "http://127.0.0.1:3124",
+    "health":  {
+                   "ok":  true,
+                   "service":  "saas-billing-dashboard-canary",
+                   "storage":  "memory"
+               },
+    "account_id":  "acct_MqyO3S6kbIzL",
+    "checkout_status":  "payment_ready",
+    "metrics":  {
+                    "total_accounts":  1,
+                    "active_checkouts":  1,
+                    "total_events":  2,
+                    "monthly_recurring_revenue_cents":  49500
+                },
+    "event_types":  [
+                        "checkout_payment_ready",
+                        "account_created"
+                    ],
+    "checked_at":  "2026-05-14T08:15:32.3625423+05:30"
+}
