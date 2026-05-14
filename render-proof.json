@@ -1,0 +1,8 @@
+{
+  "render_api_key_present": false,
+  "deployed": false,
+  "blocker": "RENDER_API_KEY is absent, so Render service creation/deploy could not be performed from this runner.",
+  "live_url": null,
+  "live_api_checks": "not_run_render_blocked",
+  "browser_ui_checks": "local homepage HTML verified by automated test and local journey script; live browser check not run because Render deploy is blocked"
+}
