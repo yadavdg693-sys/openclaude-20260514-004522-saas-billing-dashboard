@@ -1,0 +1,11 @@
+github.com
+  ✓ Logged in to github.com account yadavdg693-sys (keyring)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: <redacted>
+
+  X Failed to log in to github.com account digvijayyadav93 (default)
+  - Active account: false
+  - The token in default is invalid.
+  - To re-authenticate, run: gh auth login -h github.com
+  - To forget about this account, run: gh auth logout -h github.com -u digvijayyadav93

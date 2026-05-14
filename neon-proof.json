@@ -1,0 +1,24 @@
+{
+  "project_id": "flat-silence-08268290",
+  "project_name": "openclaude-20260514-004522-saas-billing-dashboard",
+  "branch_id": "br-holy-star-aqi3y1xx",
+  "branch_name": "main",
+  "database": "neondb",
+  "database_url": "postgresql://<redacted>",
+  "tables": [
+    "canary_billing_accounts",
+    "canary_billing_events"
+  ],
+  "canary_account": {
+    "account_id": "acct_wave2_canary",
+    "account_email": "billing@example.com",
+    "company_name": "Billing Canary Inc",
+    "plan": "pro",
+    "seats": 5,
+    "billing_status": "payment_ready"
+  },
+  "row_counts": {
+    "account_rows_for_billing_example": 1,
+    "event_rows_for_acct_wave2_canary": 2
+  }
+}

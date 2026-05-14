@@ -1,0 +1,35 @@
+
+> saas-billing-dashboard-canary@1.0.0 verify:local
+> tsx scripts/verify-local.ts
+
+{
+  "baseUrl": "http://127.0.0.1:55490",
+  "health": {
+    "ok": true,
+    "service": "saas-billing-dashboard-canary",
+    "storage": "memory"
+  },
+  "account_id": "acct_HjjBnnTKfJgr",
+  "checkout_status": "payment_ready",
+  "metrics": {
+    "total_accounts": 1,
+    "active_checkouts": 1,
+    "total_events": 2,
+    "monthly_recurring_revenue_cents": 49500
+  },
+  "account_proof": {
+    "account_id": "acct_HjjBnnTKfJgr",
+    "account_email": "billing@example.com",
+    "company_name": "Billing Canary Inc",
+    "plan": "pro",
+    "seats": 5,
+    "billing_status": "payment_ready",
+    "checkout_status": "payment_ready",
+    "created_at": "2026-05-14T02:27:54.322Z",
+    "updated_at": "2026-05-14T02:27:54.332Z"
+  },
+  "event_types": [
+    "checkout_payment_ready",
+    "account_created"
+  ]
+}
